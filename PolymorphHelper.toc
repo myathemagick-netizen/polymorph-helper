@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Polymorph Helper
 ## Notes: Shows which Polymorph variants your Mage has learned and how to get the ones you're missing.
 ## Author: Myathe
-## Version: 1.0.3
+## Version: 1.0.4
 ## IconTexture: Interface\Icons\Spell_Nature_Polymorph
 ## X-Curse-Project-ID: 1510600
 ## SavedVariables:
